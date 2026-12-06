@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS GAME STORE</title>
+
+<script>
+(function () {
+    var ua = navigator.userAgent || "";
+
+    if (/PlayStation\s*4/i.test(ua)) {
+        window.location.replace("../gh-test/g2all/index.html");
+    }
+    else if (/PlayStation\s*5/i.test(ua)) {
+        window.location.replace("../ps5.html");
+    }
+})();
+</script>
+
+<style>
+body {
+    background: #080808;
+    color: #f5be58;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 20vh;
+}
+</style>
+</head>
+
+<body>
+<h1>PS GAME STORE</h1>
+<p>Open this link on PlayStation 4 or PlayStation 5.</p>
+</body>
+</html>
