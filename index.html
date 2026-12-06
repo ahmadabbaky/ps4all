@@ -1,28 +1,47 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PS GAME STORE | PlayStation Host</title>
-<script>
-(function () {
-  var ua = navigator.userAgent || '';
-  if (/PlayStation\s+4(?:\/|\s)/i.test(ua)) {
-    window.location.replace('./gh-test/g2all/index.html');
-  }
-}());
-</script>
-<style>
-html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;background:#080b12;color:#f6d98a}
-main{max-width:620px;margin:10vh auto;padding:35px 22px;text-align:center}
-h1{font-size:42px;letter-spacing:2px;margin-bottom:12px}
-p{color:#d4d4d4;line-height:1.6}
-a{display:block;margin:22px auto;padding:18px 10px;max-width:380px;border:1px solid #bd8b28;color:#fff;text-decoration:none;border-radius:12px;background:#151922}
-small{color:#9fa4af}
-</style>
+<!DOCTYPE html>
+<html><head>
+<title>PS4 Exploit Host by أحمد عبد الباقي</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body><main><h1>PS GAME STORE</h1><p>PlayStation 4 Host. PS4 browsers redirect automatically.</p>
-<a href="./gh-test/g2all/index.html">PlayStation 4 Host (PS GAME STORE)</a>
+<body>
+<script>
+var histlength=history.length;history.go(-histlength-2);
+</script>
+<h1 id=msgs>PS4 Exploit Host by أحمد عبد الباقي</h1>
+<hr>
+<br>
+<div id=menu>
+<h1 style="font-size: 18px;color: yellow;">Select Your Firmware</h1>
+<button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.02 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'" onclick="location.replace('g2all/index.html')"> GoldHEN Multi FW </button>
+<button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
+<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'"> 6.72 FW GoldHEN </button></a>
+<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'"> 6.72 FW v3.0 </button></a>
+<br>
+<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'"> 9.00 FW GoldHEN </button></a>
+<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'"> 9.00 FW v3.0 </button></a>
+<br>
+<button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'" onclick="location.replace('restore/index.html')"> Restore Host </button>
+<br>
+<button class="btn btn-onln" onmouseover="msgs.innerHTML='للتواصل مع أحمد عبد الباقي لخدمات الصيانة'" onmouseout="msgs.innerHTML='PS4 Exploit Host by أحمد عبد الباقي'" onclick="contact()" style="margin-top: 137px;margin-bottom: 77px;width: 468px;"> للتواصل والدعم الفني </button>
+<h1 style="margin-top: 78px;">تم التعديل بواسطة:<span style="color: #f31414;margin-left: 10px;margin-right: 10px;font-weight:bold;">أحمد عبد الباقي</span>لصيانة البلايستيشن</h1>
+</div>
+<div id=contact_info style="display:none;">
+<h1 style="font-size: 22px;color: yellow;">للتواصل مع أحمد عبد الباقي:</h1>
+<br>
+<h1 style="font-size: 26px; direction: ltr; color: white;">📞 01030013388</h1>
+<br>
+<button class="btn" onclick="load_menu()"> رجوع </button>
+</div>
+<script>
+function contact(){
+document.getElementById("contact_info").style.display = "block";
+document.getElementById("menu").style.display = "none";
+}
 
-<small>PS4 host based on GamerHack. Original developer credits retained.</small>
-</main></body></html>
+function load_menu(){
+document.getElementById("menu").style.display = "block";
+document.getElementById("contact_info").style.display = "none";
+}
+</script>
+</body>
+</html>
